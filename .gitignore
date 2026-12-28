@@ -1,0 +1,8 @@
+# Dataset (not redistributed) and generated files
+DB_Coursework/
+dataset_cache.npz
+figures/
+
+__pycache__/
+.ipynb_checkpoints/
+.idea/
